@@ -1,0 +1,270 @@
+{
+  "slug": "double_sale",
+  "case_id": "case-sample-double-sale",
+  "title": "Lahore · Mauza Kahna Nau (Double Sale Sample)",
+  "title_ur": "لاہور · موضع کاہنہ نو (دوہری فروخت نمونہ)",
+  "plot": {
+    "district": "Lahore",
+    "mauza": "Mauza Kahna Nau",
+    "khewat": "142",
+    "khasra": "1187/2"
+  },
+  "expected_verdict": "do_not_pay",
+  "documents": [
+    {
+      "doc_id": "doc-ds-fard",
+      "type": "fard",
+      "filename": "fard_double_sale.png",
+      "image_path": "D:\\Zameen-Guard\\data\\cases\\double_sale\\fard_double_sale.png",
+      "extracted": {
+        "owner_name": {
+          "value": "Haji Saeed Ahmad",
+          "confidence": 0.94,
+          "page": 1,
+          "bbox": [
+            0.0533,
+            0.1352,
+            0.9467,
+            0.1959
+          ]
+        },
+        "father_name": {
+          "value": "Muhammad Ismail",
+          "confidence": 0.92,
+          "page": 1,
+          "bbox": [
+            0.0533,
+            0.2041,
+            0.9467,
+            0.2648
+          ]
+        },
+        "district": {
+          "value": "Lahore",
+          "confidence": 0.98,
+          "page": 1,
+          "bbox": [
+            0.0533,
+            0.273,
+            0.9467,
+            0.3336
+          ]
+        },
+        "mauza": {
+          "value": "Mauza Kahna Nau",
+          "confidence": 0.96,
+          "page": 1,
+          "bbox": [
+            0.0533,
+            0.3418,
+            0.9467,
+            0.4025
+          ]
+        },
+        "khewat": {
+          "value": "142",
+          "confidence": 0.95,
+          "page": 1,
+          "bbox": [
+            0.0533,
+            0.4107,
+            0.9467,
+            0.4713
+          ]
+        },
+        "khasra": {
+          "value": "1187/2",
+          "confidence": 0.93,
+          "page": 1,
+          "bbox": [
+            0.0533,
+            0.4795,
+            0.9467,
+            0.5402
+          ]
+        },
+        "area": {
+          "value": "10 marla",
+          "confidence": 0.68,
+          "page": 1,
+          "bbox": [
+            0.0533,
+            0.5484,
+            0.9467,
+            0.609
+          ]
+        },
+        "mutation_no": {
+          "value": "INT-2024-7741",
+          "confidence": 0.91,
+          "page": 1,
+          "bbox": [
+            0.0533,
+            0.6172,
+            0.9467,
+            0.6779
+          ]
+        },
+        "issue_date": {
+          "value": "2024-02-28",
+          "confidence": 0.95,
+          "page": 1,
+          "bbox": [
+            0.0533,
+            0.6861,
+            0.9467,
+            0.7467
+          ]
+        }
+      }
+    },
+    {
+      "doc_id": "doc-ds-registry",
+      "type": "registry",
+      "filename": "registry_double_sale.png",
+      "image_path": "D:\\Zameen-Guard\\data\\cases\\double_sale\\registry_double_sale.png",
+      "extracted": {
+        "registry_no": {
+          "value": "REG-2024-8821",
+          "confidence": 0.96,
+          "page": 1,
+          "bbox": [
+            0.0533,
+            0.1352,
+            0.9467,
+            0.1959
+          ]
+        },
+        "registry_date": {
+          "value": "2024-03-04",
+          "confidence": 0.95,
+          "page": 1,
+          "bbox": [
+            0.0533,
+            0.2041,
+            0.9467,
+            0.2648
+          ]
+        },
+        "seller_name": {
+          "value": "Haji Saeed Ahmad",
+          "confidence": 0.93,
+          "page": 1,
+          "bbox": [
+            0.0533,
+            0.273,
+            0.9467,
+            0.3336
+          ]
+        },
+        "buyer_name": {
+          "value": "Ayesha Siddiqui",
+          "confidence": 0.95,
+          "page": 1,
+          "bbox": [
+            0.0533,
+            0.3418,
+            0.9467,
+            0.4025
+          ]
+        },
+        "khasra": {
+          "value": "1187/2",
+          "confidence": 0.94,
+          "page": 1,
+          "bbox": [
+            0.0533,
+            0.4107,
+            0.9467,
+            0.4713
+          ]
+        },
+        "area": {
+          "value": "10 marla",
+          "confidence": 0.89,
+          "page": 1,
+          "bbox": [
+            0.0533,
+            0.4795,
+            0.9467,
+            0.5402
+          ]
+        },
+        "sale_price": {
+          "value": "8,500,000 PKR",
+          "confidence": 0.91,
+          "page": 1,
+          "bbox": [
+            0.0533,
+            0.5484,
+            0.9467,
+            0.609
+          ]
+        }
+      }
+    },
+    {
+      "doc_id": "doc-ds-cnic",
+      "type": "cnic",
+      "filename": "cnic_double_sale.png",
+      "image_path": "D:\\Zameen-Guard\\data\\cases\\double_sale\\cnic_double_sale.png",
+      "extracted": {
+        "full_name": {
+          "value": "Haji Saeed Ahmad",
+          "confidence": 0.95,
+          "page": 1,
+          "bbox": [
+            0.2889,
+            0.2643,
+            0.9467,
+            0.3643
+          ]
+        },
+        "father_name": {
+          "value": "Muhammad Ismail",
+          "confidence": 0.93,
+          "page": 1,
+          "bbox": [
+            0.2889,
+            0.3821,
+            0.9467,
+            0.4821
+          ]
+        },
+        "cnic_number": {
+          "value": "35202-0000142-3",
+          "confidence": 0.89,
+          "page": 1,
+          "bbox": [
+            0.2889,
+            0.5,
+            0.9467,
+            0.6
+          ]
+        },
+        "date_of_birth": {
+          "value": "1968-04-15",
+          "confidence": 0.92,
+          "page": 1,
+          "bbox": [
+            0.2889,
+            0.6179,
+            0.9467,
+            0.7179
+          ]
+        },
+        "expiry_date": {
+          "value": "2029-08-20",
+          "confidence": 0.94,
+          "page": 1,
+          "bbox": [
+            0.2889,
+            0.7357,
+            0.9467,
+            0.8357
+          ]
+        }
+      }
+    }
+  ]
+}

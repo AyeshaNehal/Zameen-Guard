@@ -1,0 +1,270 @@
+{
+  "slug": "clean",
+  "case_id": "case-sample-clean",
+  "title": "Lahore · Chak Shahzad (Clean Transfer Sample)",
+  "title_ur": "لاہور · چک شہزاد (صاف انتقال نمونہ)",
+  "plot": {
+    "district": "Lahore",
+    "mauza": "Chak Shahzad",
+    "khewat": "104",
+    "khasra": "412/1"
+  },
+  "expected_verdict": "proceed",
+  "documents": [
+    {
+      "doc_id": "doc-clean-fard",
+      "type": "fard",
+      "filename": "fard_clean.png",
+      "image_path": "D:\\Zameen-Guard\\data\\cases\\clean\\fard_clean.png",
+      "extracted": {
+        "owner_name": {
+          "value": "Tariq Mahmood",
+          "confidence": 0.97,
+          "page": 1,
+          "bbox": [
+            0.0533,
+            0.1352,
+            0.9467,
+            0.1959
+          ]
+        },
+        "father_name": {
+          "value": "Abdul Rasheed",
+          "confidence": 0.95,
+          "page": 1,
+          "bbox": [
+            0.0533,
+            0.2041,
+            0.9467,
+            0.2648
+          ]
+        },
+        "district": {
+          "value": "Lahore",
+          "confidence": 0.99,
+          "page": 1,
+          "bbox": [
+            0.0533,
+            0.273,
+            0.9467,
+            0.3336
+          ]
+        },
+        "mauza": {
+          "value": "Chak Shahzad",
+          "confidence": 0.98,
+          "page": 1,
+          "bbox": [
+            0.0533,
+            0.3418,
+            0.9467,
+            0.4025
+          ]
+        },
+        "khewat": {
+          "value": "104",
+          "confidence": 0.98,
+          "page": 1,
+          "bbox": [
+            0.0533,
+            0.4107,
+            0.9467,
+            0.4713
+          ]
+        },
+        "khasra": {
+          "value": "412/1",
+          "confidence": 0.97,
+          "page": 1,
+          "bbox": [
+            0.0533,
+            0.4795,
+            0.9467,
+            0.5402
+          ]
+        },
+        "area": {
+          "value": "10 marla",
+          "confidence": 0.96,
+          "page": 1,
+          "bbox": [
+            0.0533,
+            0.5484,
+            0.9467,
+            0.609
+          ]
+        },
+        "mutation_no": {
+          "value": "INT-2019-3104",
+          "confidence": 0.95,
+          "page": 1,
+          "bbox": [
+            0.0533,
+            0.6172,
+            0.9467,
+            0.6779
+          ]
+        },
+        "issue_date": {
+          "value": "2024-11-10",
+          "confidence": 0.97,
+          "page": 1,
+          "bbox": [
+            0.0533,
+            0.6861,
+            0.9467,
+            0.7467
+          ]
+        }
+      }
+    },
+    {
+      "doc_id": "doc-clean-registry",
+      "type": "registry",
+      "filename": "registry_clean.png",
+      "image_path": "D:\\Zameen-Guard\\data\\cases\\clean\\registry_clean.png",
+      "extracted": {
+        "registry_no": {
+          "value": "REG-2024-5520",
+          "confidence": 0.97,
+          "page": 1,
+          "bbox": [
+            0.0533,
+            0.1352,
+            0.9467,
+            0.1959
+          ]
+        },
+        "registry_date": {
+          "value": "2024-11-14",
+          "confidence": 0.96,
+          "page": 1,
+          "bbox": [
+            0.0533,
+            0.2041,
+            0.9467,
+            0.2648
+          ]
+        },
+        "seller_name": {
+          "value": "Tariq Mahmood",
+          "confidence": 0.97,
+          "page": 1,
+          "bbox": [
+            0.0533,
+            0.273,
+            0.9467,
+            0.3336
+          ]
+        },
+        "buyer_name": {
+          "value": "Sanaullah Khan",
+          "confidence": 0.96,
+          "page": 1,
+          "bbox": [
+            0.0533,
+            0.3418,
+            0.9467,
+            0.4025
+          ]
+        },
+        "khasra": {
+          "value": "412/1",
+          "confidence": 0.97,
+          "page": 1,
+          "bbox": [
+            0.0533,
+            0.4107,
+            0.9467,
+            0.4713
+          ]
+        },
+        "area": {
+          "value": "10 marla",
+          "confidence": 0.95,
+          "page": 1,
+          "bbox": [
+            0.0533,
+            0.4795,
+            0.9467,
+            0.5402
+          ]
+        },
+        "sale_price": {
+          "value": "12,500,000 PKR",
+          "confidence": 0.94,
+          "page": 1,
+          "bbox": [
+            0.0533,
+            0.5484,
+            0.9467,
+            0.609
+          ]
+        }
+      }
+    },
+    {
+      "doc_id": "doc-clean-cnic",
+      "type": "cnic",
+      "filename": "cnic_clean.png",
+      "image_path": "D:\\Zameen-Guard\\data\\cases\\clean\\cnic_clean.png",
+      "extracted": {
+        "full_name": {
+          "value": "Tariq Mahmood",
+          "confidence": 0.98,
+          "page": 1,
+          "bbox": [
+            0.2889,
+            0.2643,
+            0.9467,
+            0.3643
+          ]
+        },
+        "father_name": {
+          "value": "Abdul Rasheed",
+          "confidence": 0.96,
+          "page": 1,
+          "bbox": [
+            0.2889,
+            0.3821,
+            0.9467,
+            0.4821
+          ]
+        },
+        "cnic_number": {
+          "value": "35201-0000104-1",
+          "confidence": 0.97,
+          "page": 1,
+          "bbox": [
+            0.2889,
+            0.5,
+            0.9467,
+            0.6
+          ]
+        },
+        "date_of_birth": {
+          "value": "1976-02-19",
+          "confidence": 0.96,
+          "page": 1,
+          "bbox": [
+            0.2889,
+            0.6179,
+            0.9467,
+            0.7179
+          ]
+        },
+        "expiry_date": {
+          "value": "2031-05-11",
+          "confidence": 0.96,
+          "page": 1,
+          "bbox": [
+            0.2889,
+            0.7357,
+            0.9467,
+            0.8357
+          ]
+        }
+      }
+    }
+  ]
+}

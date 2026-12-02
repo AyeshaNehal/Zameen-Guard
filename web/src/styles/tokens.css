@@ -1,0 +1,95 @@
+/* Zameen-Guard Design Tokens (UI Plan Section 3 — WCAG AA verified) */
+:root {
+  --bg: #F5F8F6;
+  --surface: #FFFFFF;
+  --ink: #14201B;
+  --muted: #4F5D57;
+  --border: #D3DDD8;
+  --primary: #0B6E4F;
+  --primary-strong: #075239;
+  --primary-tint: #DDF1E9;
+  --on-primary: #FFFFFF;
+  --critical: #B42318;
+  --major: #B54708;
+  --minor: #475467;
+  --ok: #067647;
+  --evidence: #FACC15;
+  --radius-sm: 8px;
+  --radius: 12px;
+  --radius-lg: 20px;
+  --shadow: 0 1px 2px rgba(20, 32, 27, 0.06), 0 8px 24px rgba(20, 32, 27, 0.08);
+  --focus: 0 0 0 3px rgba(11, 110, 79, 0.35);
+}
+
+:root[data-theme="dark"] {
+  --bg: #0E1512;
+  --surface: #16201B;
+  --ink: #EAF3EE;
+  --muted: #A9B8B0;
+  --border: #2A3A33;
+  --primary: #34D399;
+  --primary-strong: #86EFC0;
+  --primary-tint: #12332A;
+  --on-primary: #0E1512;
+  --critical: #F87171;
+  --major: #FBBF24;
+  --minor: #98A2B3;
+  --ok: #4ADE80;
+  --evidence: #FACC15;
+  --shadow: 0 1px 2px rgba(0, 0, 0, 0.35), 0 8px 24px rgba(0, 0, 0, 0.45);
+  --focus: 0 0 0 3px rgba(52, 211, 153, 0.45);
+}
+
+html[dir="rtl"] body {
+  font-family: "Noto Naskh Arabic", "Inter", system-ui, sans-serif;
+  line-height: 1.9;
+}
+
+.mono {
+  font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
+  direction: ltr;
+  unicode-bidi: isolate;
+}
+
+:focus-visible {
+  outline: none;
+  box-shadow: var(--focus);
+}
+
+@keyframes evidencePulse {
+  0% {
+    box-shadow: 0 0 0 0 rgba(250, 204, 21, 0.75);
+  }
+  70% {
+    box-shadow: 0 0 0 14px rgba(250, 204, 21, 0);
+  }
+  100% {
+    box-shadow: 0 0 0 0 rgba(250, 204, 21, 0);
+  }
+}
+
+.evidence-pulse {
+  animation: evidencePulse 900ms ease-out 2;
+}
+
+@keyframes fadeSlideIn {
+  from {
+    opacity: 0;
+    transform: translateY(8px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.animate-reveal {
+  animation: fadeSlideIn 220ms ease-out both;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  * {
+    animation-duration: 0.01ms !important;
+    transition-duration: 0.01ms !important;
+  }
+}

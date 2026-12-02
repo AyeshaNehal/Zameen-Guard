@@ -1,0 +1,16 @@
+# Python
+.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# Node / Vite
+web/node_modules/
+web/dist/
+app/static/
+
+# Local runtime & secrets
+.env
+env.yaml
+data/local_store/
+*.log
